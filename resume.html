@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Resume</h1>
+    <p>Your Name | Student / Fresher</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a class="active" href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h2>Career Objective</h2>
+      <p>To obtain an opportunity where I can apply my knowledge, improve my technical skills and contribute to the growth of an organization.</p>
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Qualification</th><th>Institution</th><th>Year</th><th>Percentage / CGPA</th></tr></thead>
+          <tbody>
+            <tr><td>Degree / Course</td><td>College Name</td><td>20XX–20XX</td><td>XX</td></tr>
+            <tr><td>PUC / 12th</td><td>College Name</td><td>20XX</td><td>XX</td></tr>
+            <tr><td>SSLC / 10th</td><td>School Name</td><td>20XX</td><td>XX</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Technical Skills</h2>
+      <ul>
+        <li>HTML and CSS</li>
+        <li>JavaScript and jQuery</li>
+        <li>Programming language: Add your language</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+      <p><strong>Project Title:</strong> Add your project name and a short explanation.</p>
+    </section>
+
+    <section class="card">
+      <h2>Strengths</h2>
+      <ul><li>Quick learner</li><li>Teamwork</li><li>Problem-solving</li></ul>
+    </section>
+
+    <section class="card">
+      <h2>Declaration</h2>
+      <p>I hereby declare that the information given above is true to the best of my knowledge.</p>
+      <p><strong>Place:</strong> Your City</p>
+      <p><strong>Date:</strong> <span id="today"></span></p>
+      <p><strong>Signature:</strong> Your Name</p>
+    </section>
+    <button class="button no-print" id="printResume">Print / Save as PDF</button>
+  </main>
+
+  <footer><p>&copy; <span id="year"></span> Your Name</p></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

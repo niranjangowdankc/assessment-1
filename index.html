@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>My Personal Website</h1>
+    <p>Welcome to my profile</p>
+  </header>
+
+  <nav class="navbar">
+    <a class="active" href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+  </nav>
+
+  <main class="container">
+    <section class="card intro">
+      <div>
+        <h2>Hello! I'm <span class="accent">Your Name</span></h2>
+        <p>
+          I am a student interested in technology, programming and web development.
+          This website contains my resume and personal bio-data.
+        </p>
+        <a class="button" href="resume.html">View My Resume</a>
+        <a class="button button-light" href="biodata.html">View Bio-data</a>
+      </div>
+      <div class="profile-placeholder" aria-label="Profile photo placeholder">YOUR<br>PHOTO</div>
+    </section>
+    <section class="card">
+      <h2>About This Website</h2>
+      <p>This multi-page website is created using HTML, CSS, JavaScript and jQuery.</p>
+      <p>Use the navigation links above to open the Resume and Bio-data pages.</p>
+    </section>
+  </main>
+
+  <footer><p>&copy; <span id="year"></span> Your Name. All rights reserved.</p></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
